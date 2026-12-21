@@ -8,7 +8,7 @@
 
 Write from life. Leave a mark.
 
-Local-first AI creation workstation for Apple silicon Macs, built with Go, SQLite, React, and Electron.
+AI creation workstation for Apple silicon Macs, built with Go, SQLite, React, and Electron.
 
 <p>
   <a href="https://vein.angoren.com/">Website</a> ·
@@ -41,13 +41,13 @@ Local-first AI creation workstation for Apple silicon Macs, built with Go, SQLit
 ## Capabilities
 
 - **Materials & coding-session distillation**
-  Capture text notes and read local **PDF, DOCX, Markdown, images, and video** inline with global **SQLite FTS5/BM25** search. Run a resumable distillation pipeline over local **Claude Code / Codex** sessions — directory discovery, task canvas, checkpoints, and evidence-linked outputs.
+  Capture text notes and read **PDF, DOCX, Markdown, images, and video** inline with global **SQLite FTS5/BM25** search. Run a resumable distillation pipeline over **Claude Code / Codex** sessions — directory discovery, task canvas, checkpoints, and evidence-linked outputs.
 - **Multi-engine agents, Skills & sentence-level diffs**
-  Connect your own model APIs or local **Claude Code / Codex** CLIs. Install and inspect **Skills**, handle structured clarifying questions (single-choice, multi-choice, free-form), and generate images in-thread. Highlight text or triple-click a paragraph for targeted edits; review proposals as selectable sentence diffs backed by an immutable version timeline.
+  Connect model APIs or **Claude Code / Codex** CLIs on the same machine. Install and inspect **Skills**, handle structured clarifying questions (single-choice, multi-choice, free-form), and generate images in-thread. Highlight text or triple-click a paragraph for targeted edits; review proposals as selectable sentence diffs backed by an immutable version timeline.
 - **Canvas, project graph & multi-platform delivery**
-  Jump bidirectionally between canvas outline blocks, cited materials, and manuscript paragraphs. Organize projects in a dual-ring graph linking local folders, materials, source drafts, and platform editions (**WeChat Official Account, Zhihu, X posts & long posts**). Preview with pluggable themes, push fixed revisions straight to platform draft boxes via the built-in browser, schedule on a local calendar, copy rich text, or export plain Markdown.
-- **Local architecture & data boundaries**
-  Electron + React/TypeScript + Go local service + SQLite. Go owns domain rules, transactions, and revision-conflict guards; citations bind to fixed snapshots so later source edits never alter past work. No account is required for local use; cloud models only receive the active message, thread context, and snapshots you explicitly select.
+  Jump bidirectionally between canvas outline blocks, cited materials, and manuscript paragraphs. Organize projects in a dual-ring graph linking local folders, materials, source drafts, and platform editions (**WeChat Official Account, Zhihu, X posts & long posts**). Preview with pluggable themes, push fixed revisions straight to platform draft boxes via the built-in browser, schedule on a publishing calendar, copy rich text, or export plain Markdown.
+- **Architecture & data boundaries**
+  Electron + React/TypeScript + Go domain service + SQLite. Go owns domain rules, transactions, and revision-conflict guards behind replaceable adapters; agent runtimes and model sessions never act as business truth. Citations bind to fixed snapshots so later source edits never alter past work. Data defaults to on-device SQLite and works without an account; remote models only receive the active message, thread context, and snapshots you explicitly select.
 
 ## Interface
 
@@ -96,7 +96,7 @@ This repository hosts public releases, release notes, and issue tracking for Vei
 
 - **Status:** The first public Apple silicon `.dmg` build is being prepared. Click **Watch → Custom → Releases** at the top right of this repository to get notified when it publishes.
 - **System:** macOS on Apple silicon (M-series).
-- **Install & update:** Open the `.dmg` from [GitHub Releases](https://github.com/gorenx/vein/releases) and drag **Vein** into `Applications`. Updating preserves all local SQLite data and version history.
+- **Install & update:** Open the `.dmg` from [GitHub Releases](https://github.com/gorenx/vein/releases) and drag **Vein** into `Applications`. Updating preserves all SQLite data and version history.
 
 ## Feedback
 
