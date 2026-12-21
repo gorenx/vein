@@ -1,14 +1,17 @@
-name: 提出建议 · Feature request
-description: 提出改进 Impact 的想法
+name: Feature request · 提出建议
+description: Share an idea to improve Vein · 分享让 Vein 更顺手的想法
 title: '[Suggestion] '
 body:
   - type: markdown
     attributes:
-      value: 此 Issue 对所有人公开。请移除账号、密钥和私人内容。
+      value: |
+        This issue is publicly visible. Please remove personal notes, account details, and API keys before submitting.
+
+        此 Issue 对所有人公开，提交前请移除私人内容、账号信息与 API 密钥。
   - type: textarea
     id: suggestion
     attributes:
-      label: 建议
-      description: 你想完成什么？目前哪里不便？
+      label: Suggestion · 建议内容
+      description: What are you trying to accomplish, and what feels inconvenient today? · 你想完成什么？目前哪里不够顺手？
     validations:
       required: true

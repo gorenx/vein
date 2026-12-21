@@ -1,1 +1,8 @@
 blank_issues_enabled: false
+contact_links:
+  - name: Vein Website · 官方网站
+    url: https://vein.angoren.com/
+    about: Explore product design, use cases, and the 30-second brand film · 了解产品设计、使用场景与品牌短片
+  - name: User Guide · 使用指南
+    url: https://vein.angoren.com/guide/
+    about: Learn how saving, referencing, reviewing diffs, and exporting work · 查看记录、引用、逐句审阅与导出说明
