@@ -8,11 +8,12 @@
 
 **Write from life. Leave a mark.**
 
-Write with AI, starting with your own notes, photos, and documents — kept locally on your Mac.
+A local-first AI workspace for Mac that turns everyday notes, photos, documents, and real work into lasting public value — bridging effortless daily capture with a serious publishing workstation.
 
 <p>
   <a href="https://vein.angoren.com/">Website</a> ·
   <a href="https://vein.angoren.com/product/">Product Design</a> ·
+  <a href="https://vein.angoren.com/scenarios/">Use Cases</a> ·
   <a href="https://vein.angoren.com/guide/">User Guide</a> ·
   <a href="https://vein.angoren.com/film/">30s Film</a> ·
   <a href="https://github.com/gorenx/vein/releases">Releases</a> ·
@@ -41,44 +42,44 @@ Write with AI, starting with your own notes, photos, and documents — kept loca
 
 <br />
 
-## Following one observation to print
+## From everyday accumulation to public value
 
-A two-line note saved in passing does not need to become an essay today. Keep it close in **Vein**, and let it surface when a piece truly needs it.
+Most worthwhile pieces start as a passing note, a photo, or a real problem you solved at work — not a blank page. **Vein** keeps daily capture effortless, then grows into a focused workstation when you are ready to turn what you know into writing worth signing your name to.
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <img src="assets/en/flow-capture.webp" alt="Vein Materials showing an expanded field note alongside three photographs" width="100%" />
-      <p><strong>1. Keep the sentence before it fades</strong><br />
-      Jot down observations or drop in photos and documents without sorting folders or inventing titles. Cite the same material across multiple pieces while your original wording stays intact.</p>
+      <p><strong>1. Capture effortlessly &amp; distill real work</strong><br />
+      Save stray thoughts, photographs, and documents without building folders — or distill first-hand materials from local <strong>Claude Code / Codex</strong> sessions. Reuse the same source across multiple pieces while your original record stays intact.</p>
     </td>
     <td width="50%" valign="top">
       <img src="assets/en/flow-canvas.webp" alt="Vein Article Canvas linking outline sections to materials and the manuscript" width="100%" />
-      <p><strong>2. Trace the threads on a canvas</strong><br />
-      Arrange outline beats, text excerpts, and photographs on one quiet canvas. Connect each section back to the exact observation that anchored it, right beside the manuscript.</p>
+      <p><strong>2. Think with sources on a canvas</strong><br />
+      Bring chosen material snapshots into conversation, then lay out outline beats, excerpts, and images on a dedicated canvas. Fine lines trace every paragraph back to the real observation that anchored it.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <img src="assets/en/flow-review.webp" alt="Vein Edit Suggestions showing selectable sentence-level diffs" width="100%" />
-      <p><strong>3. AI proposes. The last word is yours.</strong><br />
-      Ask AI to refine a passage from the corner conversation. Every proposal opens as a selectable sentence-level diff with version history — never silent rewrites.</p>
+      <p><strong>3. Line-by-line review, never silent rewrites</strong><br />
+      Ask AI to refine a chosen passage without surrendering your voice. Proposals open as selectable sentence-level diffs backed by immutable version history — facts and final phrasing always stay yours.</p>
     </td>
     <td width="50%" valign="top">
       <img src="assets/en/flow-publish.webp" alt="Vein Articles paired with a live mobile reading preview" width="100%" />
-      <p><strong>4. Read as a reader before sharing</strong><br />
-      Check mobile pacing, typography, and white space beside your draft with restrained reading themes, then copy formatted rich text or export clean Markdown.</p>
+      <p><strong>4. Multi-platform editions &amp; calm delivery</strong><br />
+      Branch one source piece into editions for different platforms (WeChat Official Account, Zhihu, X), check live mobile reading layouts beside your draft, send to platform draft boxes, copy rich text, or export clean Markdown.</p>
     </td>
   </tr>
 </table>
 
 ---
 
-## Local-first by design
+## Local-first & explicit boundaries
 
-- **Your archive stays on your Mac.** Notes, photographs, conversations, drafts, and version history live locally on your disk.
-- **Explicit AI boundaries.** Local writing requires no account. Bring your own model provider in Settings; cloud models receive only your prompt, relevant conversation context, and the materials you explicitly choose to share.
-- **Reversible by default.** Review edits line by line, keep immutable version history, and export clean Markdown whenever you wish.
+- **Your archive lives on your Mac.** Materials, conversations, canvases, drafts, and immutable version history are stored locally — no mandatory account required.
+- **Bring your own models or local agents.** Configure your preferred model APIs or connect local **Claude Code / Codex**. Cloud models only receive your prompt, relevant thread context, and the material snapshots you explicitly select.
+- **Built for authorship, not AI slop.** Every change is reviewable sentence by sentence, reversible through version history, and portable as clean Markdown.
 
 ---
 
@@ -102,11 +103,11 @@ A two-line note saved in passing does not need to become an essay today. Keep it
 
 ## Vein for Mac
 
-This repository hosts public releases, release notes, and issue tracking for **Vein**.
+This repository hosts public installers, release notes, and issue tracking for **Vein**.
 
 - **Platform:** Built for Macs with Apple silicon (M-series).
-- **Download:** Public installers and release notes are published on [GitHub Releases](https://github.com/gorenx/vein/releases). Once downloaded, open the `.dmg` installer and drag **Vein** into `Applications`.
-- **Updating:** Save open drafts, quit Vein, and replace the app from the newer installer — all local notes, drafts, and version history remain untouched.
+- **Download:** Public builds and release notes are published on [GitHub Releases](https://github.com/gorenx/vein/releases). Open the `.dmg` installer and drag **Vein** into `Applications`.
+- **Updating:** Save open drafts, quit Vein, and replace the app from the newer installer — all local materials, drafts, and version history remain untouched.
 
 ## Feedback & Issues
 
