@@ -8,7 +8,7 @@
 
 记录自己，自然影响世界。
 
-面向 Apple 芯片 Mac 的本地优先 AI 工作空间。把日常笔记、照片、文档和本机 Claude Code / Codex 会话留在本地，整理成可发布的文章。
+面向 Apple 芯片 Mac 的本地优先 AI 创作工作站，基于 Go、SQLite、React 与 Electron 构建。
 
 <p>
   <a href="https://vein.angoren.com/zh/">官网</a> ·
@@ -38,40 +38,41 @@
 
 <br />
 
-## 工作流
+## 核心能力
+
+- **多源素材与编码会话提炼**
+  支持随手记与本地 **PDF / DOCX / Markdown / 图片 / 视频** 原生阅读，配合全局 **SQLite FTS5/BM25** 检索。内置面向本机 **Claude Code / Codex** 会话的可断点提炼流水线，支持按项目目录发现、任务画布、检查点续跑与原文证据回溯。
+- **多引擎 Agent、Skills 与逐句审阅**
+  可接入自有模型 API 或本机 **Claude Code / Codex** CLI；支持安装/审查 **Skills**、对话内结构化追问（单选/多选/自由回答）与配图生成。正文划词或三击整段即可发起局部改稿，以逐句红绿 Diff 勾选落盘，并自动留存不可变版本时间线。
+- **画布、项目图谱与多平台交付**
+  画布提纲、引用素材与正文段落双向定位；项目页以双环衍生图谱串联本地目录、关联素材、原稿与平台稿。支持一稿衍生 **公众号、知乎、X（短帖与长帖）** 分支稿，配可插拔排版主题、**内置浏览器直投平台草稿箱**、本地发布日历、富文本复制及纯 Markdown 导出。
+- **本地工程架构与数据边界**
+  采用 Electron + React/TypeScript + Go 本地业务服务 + SQLite，Go 独占业务规则、事务与修订冲突保护。引用绑定固定快照，原件后续修改不会破坏历史引用。本地使用免登录，只有主动发出的消息、当前上下文和显式选中的素材快照会发送给云端模型。
+
+## 界面实拍
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <img src="assets/zh/flow-capture.webp" alt="Vein 素材库与实景照片" width="100%" />
-      <p><strong>1. 记录素材与工作会话</strong><br />
-      随手记下文字、照片和文档，不用先建文件夹；也可以直接从本机 <strong>Claude Code / Codex</strong> 会话提取素材。同一份素材可在多篇文章里反复引用，原件保持不变。</p>
+      <p><strong>素材库</strong> · 笔记、本地文档、照片视频与会话提炼素材统一检索与复用。</p>
     </td>
     <td width="50%" valign="top">
       <img src="assets/zh/flow-canvas.webp" alt="Vein 文章画布与溯源连线" width="100%" />
-      <p><strong>2. 对话与画布溯源</strong><br />
-      选中素材快照发起对话，把提纲、摘录和配图排布在画布上。连线标出每段内容对应的原始材料，点击可直接定位正文段落。</p>
+      <p><strong>双向联动画布</strong> · 提纲节点连回原始素材，并可直接定位正文对应段落。</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <img src="assets/zh/flow-review.webp" alt="Vein 逐句差异审阅" width="100%" />
-      <p><strong>3. 逐句审阅与版本历史</strong><br />
-      AI 的修改以红绿差异逐句展示，勾选确认后才会写入正文，不会直接覆盖原稿。每次保存自动生成不可变历史版本，随时可对比或恢复。</p>
+      <p><strong>逐句差异审阅</strong> · 红绿 Diff 按句勾选确认并核对修订号，不静默覆盖原稿。</p>
     </td>
     <td width="50%" valign="top">
       <img src="assets/zh/flow-publish.webp" alt="Vein 手机阅读排版实时预览" width="100%" />
-      <p><strong>4. 多平台分支与导出</strong><br />
-      从同一篇原稿拆出公众号、知乎、X 等平台分支稿，在编辑区旁按手机宽度实时预览排版，支持发送到平台草稿箱、复制富文本或导出纯 Markdown。</p>
+      <p><strong>实时排版与交付</strong> · 编辑区旁对照手机阅读主题预览，支持直投草稿箱、复制富文本或导出 Markdown。</p>
     </td>
   </tr>
 </table>
-
-## 数据与模型边界
-
-- **本地存储**：素材、对话、画布、文稿和历史版本保存在本机 SQLite，本地使用无需登录账号。
-- **模型与本机 Agent**：可配置自己的模型 API，或直连本机 **Claude Code / Codex**。只有主动发出的消息、当前对话上下文和明确选中的素材快照会发送给云端模型。
-- **开放导出**：随时可导出纯 Markdown 或复制富文本。
 
 ## 品牌短片
 
@@ -93,9 +94,9 @@
 
 本仓库用于发布 Vein 的公开安装包、版本说明和问题跟踪。
 
+- **发布状态**：首个 Apple 芯片 Mac 公开安装包（`.dmg`）正在准备中。点击页面右上角 **Watch → Custom → Releases** 即可在首版发布时收到通知。
 - **适用设备**：配备 Apple 芯片（M 系列）的 Mac。
-- **安装**：从 [GitHub Releases](https://github.com/gorenx/vein/releases) 下载 `.dmg`，打开后将 **Vein** 拖入「应用程序」。
-- **更新**：保存正在编辑的文稿并退出 Vein，用新版 `.dmg` 替换旧版，原有本地数据和历史版本会保留。
+- **安装与更新**：从 [GitHub Releases](https://github.com/gorenx/vein/releases) 下载 `.dmg`，拖入「应用程序」即可；覆盖更新会完整保留本地 SQLite 数据与历史版本。
 
 ## 问题反馈
 

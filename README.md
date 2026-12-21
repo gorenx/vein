@@ -8,7 +8,7 @@
 
 Write from life. Leave a mark.
 
-Local-first AI workspace for Apple silicon Macs. Keep notes, photos, documents, and local Claude Code / Codex sessions on your machine, then turn them into finished drafts.
+Local-first AI creation workstation for Apple silicon Macs, built with Go, SQLite, React, and Electron.
 
 <p>
   <a href="https://vein.angoren.com/">Website</a> ·
@@ -38,40 +38,41 @@ Local-first AI workspace for Apple silicon Macs. Keep notes, photos, documents, 
 
 <br />
 
-## How it works
+## Capabilities
+
+- **Materials & coding-session distillation**
+  Capture text notes and read local **PDF, DOCX, Markdown, images, and video** inline with global **SQLite FTS5/BM25** search. Run a resumable distillation pipeline over local **Claude Code / Codex** sessions — directory discovery, task canvas, checkpoints, and evidence-linked outputs.
+- **Multi-engine agents, Skills & sentence-level diffs**
+  Connect your own model APIs or local **Claude Code / Codex** CLIs. Install and inspect **Skills**, handle structured clarifying questions (single-choice, multi-choice, free-form), and generate images in-thread. Highlight text or triple-click a paragraph for targeted edits; review proposals as selectable sentence diffs backed by an immutable version timeline.
+- **Canvas, project graph & multi-platform delivery**
+  Jump bidirectionally between canvas outline blocks, cited materials, and manuscript paragraphs. Organize projects in a dual-ring graph linking local folders, materials, source drafts, and platform editions (**WeChat Official Account, Zhihu, X posts & long posts**). Preview with pluggable themes, push fixed revisions straight to platform draft boxes via the built-in browser, schedule on a local calendar, copy rich text, or export plain Markdown.
+- **Local architecture & data boundaries**
+  Electron + React/TypeScript + Go local service + SQLite. Go owns domain rules, transactions, and revision-conflict guards; citations bind to fixed snapshots so later source edits never alter past work. No account is required for local use; cloud models only receive the active message, thread context, and snapshots you explicitly select.
+
+## Interface
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <img src="assets/en/flow-capture.webp" alt="Vein Materials with notes and photos" width="100%" />
-      <p><strong>1. Capture notes and work sessions</strong><br />
-      Save text notes, photos, and documents without folder setup, or extract material from local <strong>Claude Code / Codex</strong> sessions. Cite the same item across multiple drafts while the original record stays untouched.</p>
+      <p><strong>Materials library</strong> · Notes, documents, media, and distilled session items in one searchable library.</p>
     </td>
     <td width="50%" valign="top">
       <img src="assets/en/flow-canvas.webp" alt="Vein Article Canvas linking outline sections to materials" width="100%" />
-      <p><strong>2. Link outline and sources on a canvas</strong><br />
-      Bring selected snapshots into conversation, then place outline blocks, excerpts, and images on a canvas. Edges connect each section back to its source and locate the matching paragraph in the draft.</p>
+      <p><strong>Bidirectional canvas</strong> · Outline nodes linked back to source materials and exact manuscript paragraphs.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <img src="assets/en/flow-review.webp" alt="Vein sentence-level diff review" width="100%" />
-      <p><strong>3. Review edits line by line</strong><br />
-      AI changes open as selectable sentence diffs rather than overwriting your text. Every saved edit creates an immutable version you can compare or restore later.</p>
+      <p><strong>Sentence-level review</strong> · Selectable red/green diffs with revision checks before anything touches the draft.</p>
     </td>
     <td width="50%" valign="top">
       <img src="assets/en/flow-publish.webp" alt="Vein live mobile reading preview" width="100%" />
-      <p><strong>4. Branch for platforms and export</strong><br />
-      Create platform editions (WeChat Official Account, Zhihu, X) from one source piece, preview mobile reading layout beside the editor, send to platform draft boxes, copy rich text, or export plain Markdown.</p>
+      <p><strong>Layout preview &amp; delivery</strong> · Pluggable reading themes beside the editor for draft-box push, rich-text copy, or Markdown export.</p>
     </td>
   </tr>
 </table>
-
-## Data and models
-
-- **Local storage:** Materials, conversations, canvases, drafts, and version history live in SQLite on your Mac. No account is required for local use.
-- **Models and local agents:** Connect your own model APIs or local **Claude Code / Codex**. Remote models only receive the current message, thread context, and material snapshots you explicitly select.
-- **Portable output:** Export plain Markdown or copy formatted rich text at any time.
 
 ## Brand film
 
@@ -93,9 +94,9 @@ Local-first AI workspace for Apple silicon Macs. Keep notes, photos, documents, 
 
 This repository hosts public releases, release notes, and issue tracking for Vein.
 
+- **Status:** The first public Apple silicon `.dmg` build is being prepared. Click **Watch → Custom → Releases** at the top right of this repository to get notified when it publishes.
 - **System:** macOS on Apple silicon (M-series).
-- **Install:** Download the `.dmg` from [GitHub Releases](https://github.com/gorenx/vein/releases) and drag **Vein** into `Applications`.
-- **Update:** Save open drafts, quit Vein, and replace the app from the newer `.dmg`. Local data and version history are preserved.
+- **Install & update:** Open the `.dmg` from [GitHub Releases](https://github.com/gorenx/vein/releases) and drag **Vein** into `Applications`. Updating preserves all local SQLite data and version history.
 
 ## Feedback
 
